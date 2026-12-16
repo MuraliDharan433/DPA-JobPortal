@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy>=2.0
+httpx
+beautifulsoup4
+apscheduler<4
+reportlab<4.3
+pypdf
+python-docx
+python-multipart
+anthropic
+playwright
+pyjwt

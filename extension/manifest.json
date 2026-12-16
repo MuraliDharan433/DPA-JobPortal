@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Job Portal Saver",
+  "version": "1.0.0",
+  "description": "Save the job you are viewing on LinkedIn, Naukri, Indeed and more to your Job Portal dashboard.",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1:8000/*", "http://localhost:8000/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Job Portal Saver" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.linkedin.com/jobs/*",
+        "https://*.naukri.com/*",
+        "https://*.indeed.com/*",
+        "https://*.indeed.co.in/*",
+        "https://*.glassdoor.com/*",
+        "https://*.glassdoor.co.in/*",
+        "https://*.foundit.in/*",
+        "https://*.instahyre.com/*",
+        "https://wellfound.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

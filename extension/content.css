@@ -1,0 +1,9 @@
+#jp-widget { position: fixed; right: 16px; bottom: 16px; z-index: 2147483647; font: 13px/1.4 -apple-system, "Segoe UI", sans-serif; max-width: 320px; }
+#jp-widget #jp-row { display: flex; gap: 6px; justify-content: flex-end; }
+#jp-widget button { border: 0; border-radius: 6px; padding: 8px 12px; cursor: pointer; font: inherit; background: #2457d6; color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+#jp-widget #jp-applied { background: #12805c; }
+#jp-widget #jp-x { background: #444; padding: 8px 9px; }
+#jp-widget #jp-msg { background: #1b1f24; color: #fff; padding: 9px 12px; border-radius: 8px; margin-bottom: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+#jp-widget #jp-msg.err { background: #b42318; }
+#jp-widget #jp-msg.ok { background: #12805c; }
+#jp-widget #jp-msg a { color: #fff; text-decoration: underline; }
